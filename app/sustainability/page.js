@@ -1,0 +1,6 @@
+import PageShell from '@/components/PageShell';
+import { Leaf, Recycle, ShieldCheck, Sprout } from 'lucide-react';
+
+export default function Sustainability(){
+ return <PageShell><main><section className="pageHero"><span className="label reveal">Sustainability</span><h1 className="reveal-left">Better packaging choices for cleaner business operations.</h1><p className="reveal-right">Classy sustainability messaging with minimal motion, premium spacing and strong visual hierarchy.</p></section><section className="section sustainabilityPreview"><div className="sustainCard reveal-left"><Leaf size={48}/><h2>Compostable thinking, commercial strength.</h2><p>We position packaging as a responsible business decision: useful, printable, supplier-ready and better aligned with sustainability commitments.</p></div><div className="sustainGrid"><div className="sustainItem reveal-right"><Sprout/><span>Renewable resource packaging</span></div><div className="sustainItem reveal-right"><Recycle/><span>Designed for responsible disposal</span></div><div className="sustainItem reveal-right"><ShieldCheck/><span>Certificate-led customer confidence</span></div><div className="sustainItem reveal-right"><Leaf/><span>Eco-conscious brand presentation</span></div></div></section></main></PageShell>
+}
